@@ -1,5 +1,5 @@
 Restaurant Menu
 
-Burger:180
-Pizza: 500
+Burger:220
+Pizza: 550
 Pasta: 300
